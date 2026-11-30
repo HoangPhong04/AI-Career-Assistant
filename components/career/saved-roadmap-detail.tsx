@@ -161,7 +161,7 @@ export function SavedRoadmapDetail({
                   để có điểm và tóm tắt đầy đủ.
                 </p>
                 <Link
-                  className="mt-3 inline-block rounded-lg bg-emerald-800 px-3.5 py-2 text-sm font-semibold text-white hover:bg-emerald-900"
+                  className="mt-3 inline-block rounded-lg bg-violet-600 px-3.5 py-2 text-sm font-semibold text-white transition hover:bg-violet-700"
                   href="/career"
                 >
                   Tạo lại lộ trình

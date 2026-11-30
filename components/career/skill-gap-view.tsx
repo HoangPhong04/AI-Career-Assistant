@@ -68,7 +68,7 @@ export function SkillGapView({
           </p>
         </div>
         <button
-          className="shrink-0 rounded border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50"
+          className="shrink-0 rounded-lg border border-violet-200 px-4 py-2 text-sm font-medium text-violet-700 transition hover:border-violet-300 hover:bg-violet-50"
           onClick={onBack}
           type="button"
         >
@@ -167,7 +167,7 @@ export function SkillGapView({
       {/* Tạo lộ trình */}
       <div className="mt-8 border-t border-neutral-200 pt-6">
         <button
-          className="rounded bg-emerald-800 px-5 py-2.5 font-semibold text-white hover:bg-emerald-900 disabled:opacity-60"
+          className="rounded-lg bg-violet-600 px-5 py-2.5 font-semibold text-white transition hover:bg-violet-700 disabled:opacity-60"
           disabled={isGenerating}
           onClick={onGenerateRoadmap}
           type="button"
