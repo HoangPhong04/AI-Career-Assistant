@@ -30,7 +30,7 @@ export function SavedRoadmapList({ roadmaps }: SavedRoadmapListProps) {
           {roadmaps.map((roadmap) => (
             <li key={roadmap.id}>
               <Link
-                className="block rounded-lg border border-neutral-200 bg-white p-3 text-left transition-colors hover:border-emerald-500 hover:bg-emerald-50/40"
+                className="block rounded-lg border border-neutral-200 bg-white p-3 text-left transition-colors hover:border-violet-300 hover:bg-violet-50/40"
                 href={`/career/${roadmap.id}`}
               >
                 <p className="truncate text-sm font-medium text-neutral-900">
@@ -43,7 +43,7 @@ export function SavedRoadmapList({ roadmaps }: SavedRoadmapListProps) {
                 <p className="mt-1 text-[11px] text-neutral-400">
                   Cập nhật {new Date(roadmap.updatedAt).toLocaleDateString("vi-VN")}
                 </p>
-                <p className="mt-2 text-xs font-medium text-emerald-800">
+                <p className="mt-2 text-xs font-medium text-violet-700">
                   Xem chi tiết →
                 </p>
               </Link>

@@ -136,7 +136,7 @@ export function RoadmapView({ roadmap, onBack }: RoadmapViewProps) {
           </p>
         </div>
         <button
-          className="shrink-0 rounded border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50"
+          className="shrink-0 rounded-lg border border-violet-200 px-4 py-2 text-sm font-medium text-violet-700 transition hover:border-violet-300 hover:bg-violet-50"
           onClick={onBack}
           type="button"
         >
@@ -221,7 +221,7 @@ export function RoadmapView({ roadmap, onBack }: RoadmapViewProps) {
                         {STATUS_LABEL[currentStatus]}
                       </span>
                       <button
-                        className="rounded border border-neutral-300 px-2.5 py-1 text-xs font-medium text-neutral-700 hover:bg-neutral-50 disabled:opacity-50"
+                        className="rounded-lg border border-violet-200 px-2.5 py-1 text-xs font-medium text-violet-700 transition hover:border-violet-300 hover:bg-violet-50 disabled:opacity-50"
                         disabled={isPending}
                         onClick={() => handleStatusChange(key, NEXT_STATUS[currentStatus])}
                         type="button"
